@@ -1,5 +1,3 @@
-#Welcome to the decoupled_auth wiki!
-
 ## Get involved
 
 Here is how you can get involved:
